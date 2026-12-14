@@ -1,0 +1,475 @@
+[
+  {
+    "title": "모든 것이 지나간다",
+    "category": "문화",
+    "rating": 5,
+    "emotions": [
+      "편안",
+      "평온"
+    ],
+    "image": "book",
+    "content": "요즘 마음이 복잡했는데, 이 책 덕분에 조금은 가벼워졌다. 지나가는 감정도 소중하다는 문장에 초록색 책갈피를 끼워 뒀다.",
+    "visibility": "PUBLIC"
+  },
+  {
+    "title": "클로버 커피",
+    "category": "음식",
+    "rating": 5,
+    "emotions": [
+      "행복",
+      "즐거움"
+    ],
+    "image": "cake",
+    "content": "딸기케이크가 정말 맛있었다! 크림이 가볍고 끝에 딸기가 한 알 더 숨어 있었다. 창가 자리는 다음에도 여기로.",
+    "visibility": "PRIVATE"
+  },
+  {
+    "title": "한강공원 산책",
+    "category": "장소",
+    "rating": 4,
+    "emotions": [
+      "평온",
+      "편안"
+    ],
+    "image": "picnic",
+    "content": "날씨가 좋아서 오랜만에 한강을 걸었다. 바람이 꽤 차서 돗자리는 일찍 접었지만 물가의 햇살은 오래 기억날 것 같다.",
+    "visibility": "PUBLIC"
+  },
+  {
+    "title": "연두색 클로버 키링",
+    "category": "물건",
+    "rating": 5,
+    "emotions": [
+      "설렘"
+    ],
+    "image": "clover",
+    "content": "가방 지퍼가 심심해서 작은 클로버를 달았다. 파우치의 체크 색이랑 이렇게 잘 맞을 줄이야.",
+    "visibility": "PRIVATE"
+  },
+  {
+    "title": "친구와 떡볶이",
+    "category": "음식",
+    "rating": 4,
+    "emotions": [
+      "즐거움",
+      "행복"
+    ],
+    "image": "tteok",
+    "content": "분명 순한 맛을 골랐는데 둘 다 물만 연거푸 마셨다. 남은 양념에 김밥까지 찍어 먹고 나왔다.",
+    "visibility": "PRIVATE"
+  },
+  {
+    "title": "도서관에서 공부한 하루",
+    "category": "활동",
+    "rating": 3,
+    "emotions": [
+      "피곤",
+      "뿌듯"
+    ],
+    "image": "",
+    "content": "두 시간 동안 첫 장만 붙들고 있었다. 자리를 바꾸고 나서야 세 문제를 풀었다. 내일은 처음부터 창가로 갈 것.",
+    "visibility": "PRIVATE"
+  },
+  {
+    "title": "데이지 스티커 쇼핑",
+    "category": "물건",
+    "rating": 4,
+    "emotions": [
+      "행복"
+    ],
+    "image": "stickers",
+    "content": "다이어리 귀퉁이에 붙이려고 한 장만 샀다. 집에서 보니 지난달 산 노트에도 같은 꽃이 있다.",
+    "visibility": "PRIVATE"
+  },
+  {
+    "title": "기말고사 끝난 날",
+    "category": "순간",
+    "rating": 5,
+    "emotions": [
+      "뿌듯",
+      "편안"
+    ],
+    "image": "",
+    "content": "끝나자마자 알람 여섯 개를 전부 껐다. 아무 계획 없이 낮잠을 자는 게 이렇게 좋다니.",
+    "visibility": "PRIVATE"
+  },
+  {
+    "title": "아이스 말차 라떼",
+    "category": "음식",
+    "rating": 4,
+    "emotions": [
+      "평온"
+    ],
+    "image": "matcha",
+    "content": "빨대 끝으로 가라앉은 가루를 한참 저었다. 단맛보다 쌉싸름한 맛이 오래 남아서 마음에 든다.",
+    "visibility": "PRIVATE"
+  },
+  {
+    "title": "노란색 머그컵을 들였다",
+    "category": "물건",
+    "rating": 5,
+    "emotions": [
+      "행복"
+    ],
+    "image": "mug",
+    "content": "손잡이에 손가락 세 개가 넉넉히 들어간다. 아침마다 이 컵부터 찾게 된다.",
+    "visibility": "PRIVATE"
+  },
+  {
+    "title": "영화관에서 보낸 저녁",
+    "category": "문화",
+    "rating": 3,
+    "emotions": [
+      "즐거움"
+    ],
+    "image": "popcorn",
+    "content": "예고편이 끝나기도 전에 팝콘을 반이나 먹었다. 영화는 중반이 조금 길었고 엔딩 음악은 좋았다.",
+    "visibility": "PUBLIC"
+  },
+  {
+    "title": "레몬 소르베",
+    "category": "음식",
+    "rating": 4,
+    "emotions": [
+      "설렘"
+    ],
+    "image": "lemon",
+    "content": "한입 먹고 눈이 번쩍 떠졌다. 껍질까지 잘게 갈아 넣어서 마지막 한 숟갈까지 향이 진했다.",
+    "visibility": "PRIVATE"
+  },
+  {
+    "title": "꽃시장에서 산 데이지 꽃다발",
+    "category": "물건",
+    "rating": 5,
+    "emotions": [
+      "행복",
+      "평온"
+    ],
+    "image": "bouquet",
+    "content": "아침 시장에서 가장 작은 다발을 골랐다. 물컵 두 개에 나눠 놓으니 부엌에서도 꽃이 보인다.",
+    "visibility": "PRIVATE"
+  },
+  {
+    "title": "새로운 플레이리스트",
+    "category": "문화",
+    "rating": 5,
+    "emotions": [
+      "즐거움"
+    ],
+    "image": "headphones",
+    "content": "친구가 보내준 열두 곡을 순서대로 들었다. 세 번째 곡이 좋아서 한 정거장 더 걸었다.",
+    "visibility": "PUBLIC"
+  },
+  {
+    "title": "비 오는 날 산책",
+    "category": "활동",
+    "rating": 2,
+    "emotions": [
+      "짜증"
+    ],
+    "image": "",
+    "content": "집 앞 골목을 나서자마자 운동화가 젖었다. 다음엔 빗소리만 집에서 듣기로.",
+    "visibility": "PRIVATE"
+  },
+  {
+    "title": "오랜만의 서점 나들이",
+    "category": "장소",
+    "rating": 5,
+    "emotions": [
+      "평온"
+    ],
+    "image": "",
+    "content": "여행 코너에서 지도책을 펼쳤다가 한 시간이 지났다. 가고 싶은 동네 이름 세 개를 적어 왔다.",
+    "visibility": "PRIVATE"
+  },
+  {
+    "title": "주말 아침 프렌치토스트",
+    "category": "음식",
+    "rating": 4,
+    "emotions": [
+      "뿌듯"
+    ],
+    "image": "",
+    "content": "식빵이 딱 두 장 남아 있었다. 첫 장은 살짝 탔고 두 번째 장은 동생에게 양보했다.",
+    "visibility": "PRIVATE"
+  },
+  {
+    "title": "작은 문구점에서 발견한 보물",
+    "category": "장소",
+    "rating": 5,
+    "emotions": [
+      "설렘"
+    ],
+    "image": "",
+    "content": "계산대 옆 바구니에서 어릴 때 쓰던 연필을 발견했다. 한 자루는 깎지 말고 그대로 두고 싶다.",
+    "visibility": "PRIVATE"
+  },
+  {
+    "title": "별 기대 없이 본 독립 영화",
+    "category": "문화",
+    "rating": 4,
+    "emotions": [
+      "슬픔",
+      "평온"
+    ],
+    "image": "",
+    "content": "마지막 버스 장면에서 눈물이 났다. 불이 켜진 뒤에도 한동안 자리에서 못 일어났다.",
+    "visibility": "PUBLIC"
+  },
+  {
+    "title": "기대보다 아쉬웠던 디저트",
+    "category": "음식",
+    "rating": 2,
+    "emotions": [
+      "슬픔"
+    ],
+    "image": "",
+    "content": "사진을 보고 주문한 타르트였는데 바닥이 눅눅했다. 다음엔 맞은편 빵집으로 가자.",
+    "visibility": "PRIVATE"
+  },
+  {
+    "title": "동생의 첫 운전",
+    "category": "사람",
+    "rating": 4,
+    "emotions": [
+      "불안",
+      "뿌듯"
+    ],
+    "image": "",
+    "content": "조수석에서 나도 모르게 브레이크를 밟았다. 주차까지 한 번에 해내는 걸 보고 그제야 웃었다.",
+    "visibility": "PRIVATE"
+  },
+  {
+    "title": "혼자만의 카페 시간",
+    "category": "장소",
+    "rating": 5,
+    "emotions": [
+      "편안"
+    ],
+    "image": "",
+    "content": "두 시간 동안 휴대폰을 가방에 넣어 뒀다. 밀린 편지 두 통을 다 썼다.",
+    "visibility": "PRIVATE"
+  },
+  {
+    "title": "초록색 체크 파우치",
+    "category": "물건",
+    "rating": 4,
+    "emotions": [
+      "즐거움"
+    ],
+    "image": "",
+    "content": "충전기와 이어폰이 한 번에 들어간다. 안감이 밝아서 작은 물건도 잘 보인다.",
+    "visibility": "PRIVATE"
+  },
+  {
+    "title": "밤 열한 시의 러닝",
+    "category": "활동",
+    "rating": 3,
+    "emotions": [
+      "피곤"
+    ],
+    "image": "",
+    "content": "세 바퀴가 목표였는데 두 바퀴에서 숨이 찼다. 오늘은 걸어서 집에 가는 것까지 운동으로 치자.",
+    "visibility": "PRIVATE"
+  },
+  {
+    "title": "전시 마지막 날",
+    "category": "문화",
+    "rating": 4,
+    "emotions": [
+      "설렘"
+    ],
+    "image": "",
+    "content": "사람이 많아 작품 설명은 거의 못 읽었다. 그래도 파란 유리로 만든 방은 다시 보고 싶다.",
+    "visibility": "PRIVATE"
+  },
+  {
+    "title": "잘못 내린 역에서",
+    "category": "순간",
+    "rating": 3,
+    "emotions": [
+      "불안"
+    ],
+    "image": "",
+    "content": "반대편 열차를 기다리다가 오래된 붕어빵 가게를 발견했다. 지각은 했지만 봉투는 따뜻했다.",
+    "visibility": "PRIVATE"
+  },
+  {
+    "title": "할머니의 전화",
+    "category": "사람",
+    "rating": 5,
+    "emotions": [
+      "행복"
+    ],
+    "image": "",
+    "content": "저녁 먹었냐는 안부로 시작해 삼십 분을 통화했다. 주말에는 내가 먼저 걸어야겠다.",
+    "visibility": "PRIVATE"
+  },
+  {
+    "title": "일요일의 무기력",
+    "category": "감정",
+    "rating": 2,
+    "emotions": [
+      "피곤",
+      "슬픔"
+    ],
+    "image": "",
+    "content": "하루 종일 이불 속에서 뒹굴었다. 저녁에 창문 하나 열고 나니 조금 나았다.",
+    "visibility": "PRIVATE"
+  },
+  {
+    "title": "빵 반죽 첫 도전",
+    "category": "활동",
+    "rating": 1,
+    "emotions": [
+      "짜증"
+    ],
+    "image": "",
+    "content": "효모를 넣는 걸 잊었다. 오븐에서 나온 건 빵 모양의 돌덩이 두 개였다.",
+    "visibility": "PRIVATE"
+  },
+  {
+    "title": "공원 벤치에서 읽은 단편",
+    "category": "문화",
+    "rating": 4,
+    "emotions": [
+      "평온"
+    ],
+    "image": "",
+    "content": "마지막 반전이 궁금해서 해가 질 때까지 앉아 있었다. 책 사이에 마른 잎 하나가 들어왔다.",
+    "visibility": "PRIVATE"
+  },
+  {
+    "title": "동네 수영장 첫날",
+    "category": "활동",
+    "rating": 3,
+    "emotions": [
+      "뿌듯"
+    ],
+    "image": "",
+    "content": "호흡이 자꾸 꼬여서 물을 많이 마셨다. 그래도 마지막엔 끝까지 발을 딛지 않았다.",
+    "visibility": "PRIVATE"
+  },
+  {
+    "title": "버스에서 본 노을",
+    "category": "순간",
+    "rating": 5,
+    "emotions": [
+      "행복"
+    ],
+    "image": "",
+    "content": "유리창에 주황빛이 번져서 다들 고개를 들었다. 같은 방향을 바라보는 풍경이 더 기억난다.",
+    "visibility": "PRIVATE"
+  },
+  {
+    "title": "새벽 배송 소동",
+    "category": "기타",
+    "rating": 2,
+    "emotions": [
+      "피곤"
+    ],
+    "image": "",
+    "content": "상자가 옆집에 도착했다. 아침 일찍 초인종을 누르기 미안해 한참 기다렸다.",
+    "visibility": "PRIVATE"
+  },
+  {
+    "title": "옥상 작은 음악회",
+    "category": "문화",
+    "rating": 5,
+    "emotions": [
+      "즐거움"
+    ],
+    "image": "",
+    "content": "드럼 소리에 맞춰 옆자리 꼬마가 손뼉을 쳤다. 앙코르 곡은 다 같이 불렀다.",
+    "visibility": "PRIVATE"
+  },
+  {
+    "title": "첫 월급으로 산 저녁",
+    "category": "사람",
+    "rating": 5,
+    "emotions": [
+      "뿌듯"
+    ],
+    "image": "",
+    "content": "부모님이 메뉴판에서 제일 싼 것만 고르셨다. 몰래 고기를 한 접시 더 시켰다.",
+    "visibility": "PUBLIC"
+  },
+  {
+    "title": "낯선 골목의 계단",
+    "category": "장소",
+    "rating": 3,
+    "emotions": [
+      "피곤"
+    ],
+    "image": "",
+    "content": "지도에는 지름길이라고 나왔다. 가파른 계단을 오르고 나서 보니 동네 지붕들이 한눈에 들어왔다.",
+    "visibility": "PRIVATE"
+  },
+  {
+    "title": "오래된 일기장을 꺼냈다",
+    "category": "감정",
+    "rating": 4,
+    "emotions": [
+      "슬픔",
+      "편안"
+    ],
+    "image": "",
+    "content": "그때는 세상이 끝나는 줄 알았던 고민도 지금 보니 작다. 몇 장 더 넘기다가 다시 서랍에 넣었다.",
+    "visibility": "PRIVATE"
+  },
+  {
+    "title": "점심시간 탁구 한 판",
+    "category": "활동",
+    "rating": 4,
+    "emotions": [
+      "즐거움"
+    ],
+    "image": "",
+    "content": "십 대 십까지 가서 결국 졌다. 내일은 서브부터 연습해 봐야지.",
+    "visibility": "PRIVATE"
+  },
+  {
+    "title": "빗소리와 재즈 음반",
+    "category": "문화",
+    "rating": 5,
+    "emotions": [
+      "평온"
+    ],
+    "image": "",
+    "content": "바늘을 올리는 소리가 유난히 선명했다. B면이 끝날 때쯤 비도 그쳤다.",
+    "visibility": "PRIVATE"
+  },
+  {
+    "title": "방 정리하다 찾은 사진",
+    "category": "순간",
+    "rating": 4,
+    "emotions": [
+      "행복"
+    ],
+    "image": "",
+    "content": "책장 뒤에서 고등학교 수학여행 사진이 나왔다. 단체 채팅방에 올렸더니 다들 자기 앞머리 얘기만 했다.",
+    "visibility": "PRIVATE"
+  },
+  {
+    "title": "자막 없이 본 애니메이션",
+    "category": "문화",
+    "rating": 3,
+    "emotions": [
+      "뿌듯"
+    ],
+    "image": "",
+    "content": "대사를 절반 정도 알아들었다. 놓친 농담은 자막을 켜고 다시 봤다.",
+    "visibility": "PRIVATE"
+  },
+  {
+    "title": "우리 동네 작은 극장",
+    "category": "문화",
+    "rating": 4,
+    "emotions": [
+      "편안"
+    ],
+    "image": "",
+    "content": "좌석이 스무 개뿐이라 스크린이 가깝게 느껴졌다. 다음 상영 일정도 달력에 적었다.",
+    "visibility": "PRIVATE"
+  }
+]

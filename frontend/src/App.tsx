@@ -1,122 +1,52 @@
-import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import './App.css'
+import { lazy, Suspense, useEffect } from 'react'
+import { useAuthStore } from './stores/auth-store'
+import { restore, logout } from './api/session'
+import { Navigate, useRouter } from '@tanstack/react-router'
+import { AuthLayout } from './components/layout/auth-layout'
+import { Outlet, useLocation } from '@tanstack/react-router'
 
-function App() {
-  const [count, setCount] = useState(0)
+const Dashboard = lazy(() => import('./components/layout/dashboard'))
 
-  return (
-    <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
-        </div>
-        <div>
-          <h1>Get started</h1>
-          <p>
-            Edit <code>src/App.tsx</code> and save to test <code>HMR</code>
-          </p>
-        </div>
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
-      </section>
-
-      <div className="ticks"></div>
-
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
-
-      <div className="ticks"></div>
-      <section id="spacer"></section>
-    </>
-  )
+export default function App() {
+  const location = useLocation()
+  const { session, status, message, preserveDestination } = useAuthStore()
+  const entry = /^\/(login|signup)\/?$/.test(location.pathname)
+  const sharing = /^\/share\/[^/]+\/?$/.test(location.pathname)
+  useEffect(() => {
+    if (!sharing && status === 'initializing') void restore()
+  }, [sharing, status])
+  if (sharing) return <Outlet />
+  if (status === 'initializing' || status === 'loggingOut') {
+    return <main className="p-12 text-center" role="status">
+      {status === 'loggingOut' ? '로그아웃 중…' : '로그인 상태를 확인하고 있어요…'}
+    </main>
+  }
+  if (status === 'restoreFailed' || status === 'logoutFailed') {
+    const leaving = status === 'logoutFailed'
+    return <main className="mx-auto max-w-md p-8">
+      <h1>{leaving ? '서버 로그아웃 실패' : '로그인 상태 확인 실패'}</h1>
+      <p role="alert">{message}</p>
+      {leaving && <p>이 화면의 개인 정보는 지웠지만 서버 세션이 남아 있을 수 있어요.</p>}
+      <button className="mt-4 rounded-xl bg-ink p-3 text-white"
+        onClick={() => void (leaving ? logout() : restore())}>다시 시도</button>
+    </main>
+  }
+  if (status === 'anonymous') {
+    return entry ? <AuthLayout /> : <Navigate to="/login" replace state={{ returnTo: preserveDestination ? location.href : undefined }} />
+  }
+  if (entry) {
+    const target = location.state.returnTo
+    const safe = typeof target === 'string'
+      && /^\/(?:home|reviews(?:\/(?:new|[1-9]\d*(?:\/edit)?))?|search|calendar|timeline|mypage(?:\/edit)?)\/?(?:\?[^#]*)?$/.test(target)
+    return safe ? <ReturnTo href={target} /> : <Navigate to="/home" replace />
+  }
+  return <Suspense fallback={<p role="status">화면을 준비하고 있어요…</p>}>
+    <Dashboard key={session} />
+  </Suspense>
 }
 
-export default App
+function ReturnTo({ href }: { href: string }) {
+  const router = useRouter()
+  useEffect(() => { router.history.replace(href) }, [router, href])
+  return null
+}

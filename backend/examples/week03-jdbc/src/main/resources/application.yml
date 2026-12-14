@@ -1,0 +1,23 @@
+server:
+  address: 127.0.0.1
+  error:
+    include-message: never
+    include-stacktrace: never
+
+spring:
+  application:
+    name: dayview
+  datasource:
+    url: ${DB_URL}
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+    hikari:
+      maximum-pool-size: 4
+      data-source-properties:
+        sslMode: REQUIRED
+  sql:
+    init:
+      mode: never
+  jackson:
+    parser:
+      strict-duplicate-detection: true

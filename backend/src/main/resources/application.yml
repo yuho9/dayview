@@ -1,0 +1,67 @@
+server:
+  address: 127.0.0.1
+  error:
+    include-message: never
+    include-stacktrace: never
+
+spring:
+  application:
+    name: dayview
+  servlet:
+    multipart:
+      max-file-size: 5MB
+      max-request-size: 16MB
+  datasource:
+    url: ${DB_URL}
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+    hikari:
+      maximum-pool-size: 4
+      data-source-properties:
+        sslMode: REQUIRED
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate.query.fail_on_pagination_over_collection_fetch: true
+  sql:
+    init:
+      mode: never
+  jackson:
+    parser:
+      strict-duplicate-detection: true
+    deserialization:
+      fail-on-unknown-properties: true
+      accept-float-as-int: false
+      fail-on-numbers-for-enums: true
+    mapper:
+      allow-coercion-of-scalars: false
+
+# MySQL duplicate-key diagnostics include the submitted value.
+logging:
+  level:
+    org.hibernate.engine.jdbc.spi.SqlExceptionHelper: OFF
+    org.hibernate.orm.jdbc.bind: OFF
+
+springdoc:
+  api-docs:
+    enabled: false
+  swagger-ui:
+    enabled: false
+
+---
+spring:
+  config:
+    activate:
+      on-profile: "dev & !prod"
+springdoc:
+  api-docs:
+    enabled: true
+    version: OPENAPI_3_0
+  swagger-ui:
+    enabled: true
+    persist-authorization: false
+    supported-submit-methods: [get]
+  paths-to-match: /api/v1/**
+  override-with-generic-response: false

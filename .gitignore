@@ -25,3 +25,10 @@ application-local.properties
 *.log
 .DS_Store
 Thumbs.db
+
+# Private files
+docs/memo.txt
+*.pem
+*.key
+*.p12
+*.jks

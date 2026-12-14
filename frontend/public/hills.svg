@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 310" preserveAspectRatio="none">
+<defs>
+<filter id="paper"><feTurbulence baseFrequency=".53" numOctaves="3" stitchTiles="stitch"/></filter>
+<g id="tree"><path stroke="#4a614b" stroke-width="3" d="M0 0v-35"/><path fill="#435d49" d="M0-10Q-17-12-10-51Q-7-91 0-96Q7-93 11-42Q15-10 0-10"/><path fill="#577256" d="M0-96Q-8-88-11-39Q-14-13 0-10Z"/></g>
+<g id="flower" stroke="#f5efd5" stroke-width="1.6"><path d="M0 0q0-11-6-19" fill="none"/><circle cx="-6" cy="-19" r="3" fill="#e8c375"/></g>
+</defs>
+<circle cx="520" cy="91" r="49" fill="#e5bb75"/>
+<path fill="#fffdf1" opacity=".8" d="M230 90q18-11 39-9 37-29 70 1 28-5 52 8zm367-31q12-11 37-10 27-22 59 2 22-1 37 8z"/>
+<path fill="#c6d0b4" d="M0 226Q162 205 279 157T461 140Q537 160 612 125T780 104V310H0Z"/>
+<path fill="#9eb095" d="M130 251Q325 108 531 176Q676 119 780 149V310H130Z"/>
+<path fill="#819978" d="M238 270Q381 199 514 182T780 120V310H238Z"/>
+<path fill="#b3bd88" d="M0 264Q160 169 375 185T780 273V310H0Z"/>
+<use href="#tree" transform="translate(420 190) scale(.60)"/><use href="#tree" transform="translate(440 191) scale(.86)"/>
+<path fill="#fff1d3" d="M462 193V158L488 137H543V194Z"/>
+<path fill="#dfceb0" d="M488 137L511 158V194H543V137Z"/>
+<path fill="#a06145" d="M455 160L485 132H537L555 159H509L485 140L464 160Z"/>
+<path fill="#86523b" d="M523 135V123H531V145Z"/>
+<path fill="#596149" d="M478 193V172H490V193M519 167h8v9h-8Z"/>
+<use href="#tree" transform="translate(576 201) scale(.75)"/>
+<path fill="#809568" d="M0 305Q329 158 557 193T780 237V310H0Z"/>
+<path fill="#e9d6a1" d="M487 192C347 225 609 218 390 310H255C580 218 310 227 481 192Z"/>
+<path fill="#596f51" d="M388 310Q626 200 780 182V310Z"/>
+<use href="#tree" transform="translate(693 249) scale(1.26)"/><use href="#tree" transform="translate(727 240) scale(1.7)"/><use href="#tree" transform="translate(661 255) scale(.9)"/>
+<path fill="#425f49" d="M470 310Q633 253 780 225V310Z"/>
+<path d="M337 54q8-3 15 6 5-12 16-12m-2 24q7-3 12 4 5-9 12-9m-4-32q5-2 10 4 4-8 11-8" fill="none" stroke="#526751" stroke-width="2.3"/>
+<use href="#flower" transform="translate(552 310) scale(0.35)"/><use href="#flower" transform="translate(589 310) scale(0.47)"/><use href="#flower" transform="translate(626 297) scale(0.59)"/><use href="#flower" transform="translate(663 283) scale(0.71)"/><use href="#flower" transform="translate(700 270) scale(0.83)"/><use href="#flower" transform="translate(737 257) scale(0.95)"/><use href="#flower" transform="translate(774 243) scale(0.35)"/><use href="#flower" transform="translate(578 309) scale(0.47)"/><use href="#flower" transform="translate(615 306) scale(0.59)"/><use href="#flower" transform="translate(652 303) scale(0.71)"/><use href="#flower" transform="translate(689 276) scale(0.83)"/><use href="#flower" transform="translate(726 293) scale(0.95)"/><use href="#flower" transform="translate(763 306) scale(0.35)"/><use href="#flower" transform="translate(567 300) scale(0.47)"/><use href="#flower" transform="translate(604 285) scale(0.59)"/><use href="#flower" transform="translate(641 298) scale(0.71)"/><use href="#flower" transform="translate(678 310) scale(0.83)"/><use href="#flower" transform="translate(715 255) scale(0.95)"/><use href="#flower" transform="translate(752 292) scale(0.35)"/><use href="#flower" transform="translate(556 308) scale(0.47)"/><use href="#flower" transform="translate(593 306) scale(0.59)"/><use href="#flower" transform="translate(630 303) scale(0.71)"/><use href="#flower" transform="translate(667 277) scale(0.83)"/><use href="#flower" transform="translate(704 258) scale(0.95)"/><use href="#flower" transform="translate(741 262) scale(0.35)"/><use href="#flower" transform="translate(778 239) scale(0.47)"/><use href="#flower" transform="translate(582 300) scale(0.59)"/><use href="#flower" transform="translate(619 309) scale(0.71)"/><use href="#flower" transform="translate(656 281) scale(0.83)"/><use href="#flower" transform="translate(693 293) scale(0.95)"/><use href="#flower" transform="translate(730 280) scale(0.35)"/><use href="#flower" transform="translate(767 287) scale(0.47)"/><use href="#flower" transform="translate(571 294) scale(0.59)"/><use href="#flower" transform="translate(608 307) scale(0.71)"/><use href="#flower" transform="translate(645 288) scale(0.83)"/><use href="#flower" transform="translate(682 304) scale(0.95)"/><use href="#flower" transform="translate(719 280) scale(0.35)"/><use href="#flower" transform="translate(756 263) scale(0.47)"/><use href="#flower" transform="translate(560 300) scale(0.59)"/><use href="#flower" transform="translate(597 288) scale(0.71)"/><use href="#flower" transform="translate(634 300) scale(0.83)"/><use href="#flower" transform="translate(671 291) scale(0.95)"/>
+<rect width="100%" height="100%" filter="url(#paper)" opacity=".24" style="mix-blend-mode:multiply"/>
+</svg>
