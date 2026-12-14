@@ -61,6 +61,3 @@ Java 21, Spring Boot, JPA, Spring Security, JWT, MySQL, Swagger
 - [ ] 통합 테스트
 - [ ] 배포
 
-## 개발 문서
-
-[DAYVIEW Notion](https://app.notion.com/p/429299e587b981a891c5d8d876453d39)
